@@ -1,0 +1,198 @@
+
+/* Main Rating History Page */
+
+.history-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Header */
+
+.history-header {
+    margin-bottom: 30px;
+}
+
+.history-header h1 {
+    color: #1e293b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.history-header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Summary */
+
+.history-summary {
+    margin-bottom: 30px;
+}
+
+.history-summary-card {
+    max-width: 300px;
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #4f46e5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.history-summary-card h3 {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.history-summary-card h2 {
+    color: #4f46e5;
+    font-size: 30px;
+    margin: 0;
+}
+
+/* Rating List */
+
+.history-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+/* Rating Card */
+
+.history-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #4f46e5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.history-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Card Header */
+
+.history-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.history-card-header h3 {
+    color: #1e293b;
+    font-size: 17px;
+}
+
+/* Badge */
+
+.history-badge {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Rating */
+
+.history-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eef2ff;
+    padding: 15px;
+    border-radius: 8px;
+    gap: 10px;
+}
+
+.history-rating span {
+    color: #475569;
+    font-size: 14px;
+}
+
+.history-rating strong {
+    color: #4f46e5;
+    font-size: 18px;
+}
+
+/* Date */
+
+.history-date {
+    margin-top: 18px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Empty State */
+
+.history-empty {
+    background: white;
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.history-empty-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.history-empty h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.history-empty p {
+    color: #64748b;
+}
+
+/* Error */
+
+.history-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Loading */
+
+.history-loading {
+    padding: 40px;
+    text-align: center;
+    color: #4f46e5;
+    font-size: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+    .history-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .history-page {
+        padding: 18px;
+    }
+
+    .history-header h1 {
+        font-size: 23px;
+    }
+
+    .history-card-header {
+        flex-wrap: wrap;
+    }
+}

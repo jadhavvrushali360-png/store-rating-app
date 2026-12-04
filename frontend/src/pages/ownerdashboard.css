@@ -1,0 +1,204 @@
+
+/* Main Owner Dashboard */
+
+.owner-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Header */
+
+.owner-header {
+    margin-bottom: 30px;
+}
+
+.owner-header h2 {
+    color: #1e293b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.owner-header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Summary Cards */
+
+.owner-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.owner-summary-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #4f46e5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.owner-summary-card:hover {
+    transform: translateY(-5px);
+}
+
+.owner-summary-card h3 {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.owner-summary-card h2 {
+    color: #4f46e5;
+    font-size: 30px;
+    margin: 0;
+}
+
+/* Store Section */
+
+.owner-section-title {
+    color: #1e293b;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* Store Grid */
+
+.owner-store-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Store Card */
+
+.owner-store-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+    border-top: 4px solid #4f46e5;
+}
+
+.owner-store-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+
+.owner-store-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.owner-store-card h3 {
+    color: #1e293b;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.owner-store-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.owner-store-card p strong {
+    color: #334155;
+}
+
+/* Rating */
+
+.owner-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eef2ff;
+    padding: 14px;
+    border-radius: 8px;
+    margin-top: 18px;
+    gap: 10px;
+}
+
+.owner-rating span {
+    color: #475569;
+    font-size: 14px;
+}
+
+.owner-rating strong {
+    color: #4f46e5;
+    font-size: 17px;
+}
+
+.owner-rating-count {
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Empty State */
+
+.owner-empty {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    color: #64748b;
+}
+
+.owner-empty h3 {
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+/* Error */
+
+.owner-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Loading */
+
+.owner-loading {
+    padding: 40px;
+    text-align: center;
+    color: #4f46e5;
+    font-size: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .owner-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .owner-store-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .owner-page {
+        padding: 18px;
+    }
+
+    .owner-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .owner-header h2 {
+        font-size: 23px;
+    }
+}
